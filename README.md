@@ -45,10 +45,6 @@ For an annual gross salary of Rs. 7,50,000:
 
 **Marginal rate:** 10% | **Effective tax rate:** 5.00%
 
-## Output Screenshots
-
-[Zero tax](screenshots/zero_tax_salary.png) · [Moderate salary](screenshots/moderate_salary.png) · [High salary](screenshots/high_salary.png) · [Invalid input](screenshots/invalid_input.png) · [Negative salary](screenshots/negative_salary.png)
-
 ## Testing
 18 functional verification scenarios passed, covering valid salaries, tax boundaries, monetary rounding and invalid inputs. Five actual output screenshots are included. No separate testing script is required to run the project.
 
