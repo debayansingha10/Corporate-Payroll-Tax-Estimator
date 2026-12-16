@@ -60,4 +60,4 @@ Corporate-Payroll-Tax-Estimator/
 ## Scope
 The tax brackets are illustrative, not statutory. PF, professional tax and other payroll deductions are outside the current scope.
 
-**Author:** Subhajit Patra
+**Author:** Debayan Singha
