@@ -53,7 +53,6 @@ For an annual gross salary of Rs. 7,50,000:
 ```text
 Corporate-Payroll-Tax-Estimator/
 ├── payroll_tax_estimator.py
-├── screenshots/
 └── README.md
 ```
 
